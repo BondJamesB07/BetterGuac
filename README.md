@@ -4,11 +4,14 @@ BetterGuac is a clientless remote access gateway for SSH, RDP, VNC and Telnet, b
 
 Your users open a browser, sign in with their email address and an authenticator code, and see only the servers you assigned to them. No VPN client, no browser plugin, no Java applet.
 
+![Stock Apache Guacamole 1.6.0 home page next to the BetterGuac home page](docs/screenshots/stock-vs-betterguac.png)
+
 > This README describes release 1.6.0+bg11. It is a full release as of November 23, 2026; it was a pre-release until then.
 
 ## Contents
 
 - What you get
+- Screenshots
 - Security status
 - Tested / not yet tested
 - Requirements
@@ -35,6 +38,26 @@ Your users open a browser, sign in with their email address and an authenticator
 - **Activity log.** Administrators see who signed in, failed sign-ins, two-factor events, server sessions with their length, admin changes and YAML sync applies on the Activity page, with filters, search and CSV export. Activity is kept for 365 days by default.
 - **Automatic database updates.** Upgrades apply BetterGuac's numbered database changes in order, after a backup of the database.
 - Security refresh (new in bg11). Tomcat 10.1.62 bundled in the Debian/Ubuntu package and Docker image, clustering jars removed, all 9 Tomcat Critical findings from bg10 are gone from the Docker image. Newer libraries in the .deb, Arch packages and Docker image: Jackson 2.21.8, Guava 33.8.0, Logback 1.5.38, MyBatis 3.6.0. MariaDB Connector/J 2.7.15 bundled in the .deb and Arch packages and in the Docker image; the .deb no longer depends on libmariadb-java or tomcat-jakartaee-migration. The .deb files were rebuilt on November 23, 2026 with the same version: they run the bundled Tomcat as their own `betterguac-web` service instead of pulling in the distribution's `tomcat10`, and require FreeRDP 3.32.2 or later (on Debian 13, from trixie-backports).
+
+## Screenshots
+
+All screenshots come from test installs with sample users and servers.
+
+**Sign-in**
+
+![BetterGuac sign-in page](docs/screenshots/sign-in.png)
+
+**Home page.** Each user sees only the servers assigned to them. Administrators also get an edit button on each server.
+
+![BetterGuac home page for an administrator on a desktop browser](docs/screenshots/home-desktop.png)
+
+**On a phone.** An administrator, a user with an open session they can resume or disconnect, and a user with no servers yet.
+
+![BetterGuac home page on a phone: admin view, open session, and empty state](docs/screenshots/home-phone.png)
+
+**Activity log.** Sign-ins, failed sign-ins, two-factor events, sessions, admin changes and YAML sync applies, with filters, search, CSV export and retention settings.
+
+![BetterGuac Activity page with filters and recent events](docs/screenshots/activity.png)
 
 ## Security status
 
