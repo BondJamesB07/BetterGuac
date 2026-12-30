@@ -47,13 +47,13 @@ All screenshots come from test installs with sample users and servers.
 
 ![BetterGuac sign-in page](docs/screenshots/sign-in.png)
 
-**Home page.** Each user sees only the servers assigned to them. Administrators also get an edit button on each server.
+**Home page.** Each user sees only the servers assigned to them, with a search box once the list gets long. Administrators also get an edit button on each server.
 
-![BetterGuac home page for an administrator on a desktop browser](docs/screenshots/home-desktop.png)
+![BetterGuac home page on a desktop browser: a user with 15 servers and the search box](docs/screenshots/home-desktop.png)
 
-**On a phone.** An administrator, a user with an open session they can resume or disconnect, and a user with no servers yet.
+**On a phone.** A user with 15 servers, a user with an open session they can resume or disconnect, and a user with no servers yet.
 
-![BetterGuac home page on a phone: admin view, open session, and empty state](docs/screenshots/home-phone.png)
+![BetterGuac home page on a phone: 15-server list, open session, and empty state](docs/screenshots/home-phone.png)
 
 **Activity log.** Sign-ins, failed sign-ins, two-factor events, sessions, admin changes and YAML sync applies, with filters, search, CSV export and retention settings.
 
